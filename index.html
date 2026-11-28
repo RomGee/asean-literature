@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voices of ASEAN: A Literary Journey</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f6f0;
+        }
+        
+        header {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        header h1 {
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+        }
+        
+        header p {
+            font-size: 1.2em;
+            font-style: italic;
+            opacity: 0.9;
+        }
+        
+        nav {
+            background-color: #1a1a2e;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s;
+            font-family: 'Arial', sans-serif;
+            font-weight: bold;
+        }
+        
+        nav ul li a:hover {
+            background-color: #fdbb2d;
+            color: #1a1a2e;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 60px 20px;
+            background: white;
+            border-radius: 10px;
+            margin-bottom: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .hero h2 {
+            font-size: 2em;
+            color: #1a2a6c;
+            margin-bottom: 20px;
+        }
+        
+        .hero p {
+            font-size: 1.1em;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #555;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #b21f1f, #fdbb2d);
+            color: white;
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1.1em;
+            font-weight: bold;
+            transition: transform 0.3s, box-shadow 0.3s;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 20px rgba(178, 31, 31, 0.4);
+        }
+        
+        .country-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+        
+        .country-card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        
+        .country-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .country-card .card-header {
+            padding: 20px;
+            color: white;
+            text-align: center;
+        }
+        
+        .country-card .card-header h3 {
+            font-size: 1.5em;
+        }
+        
+        .country-card .card-body {
+            padding: 20px;
+        }
+        
+        .country-card .card-body p {
+            color: #555;
+            margin-bottom: 15px;
+        }
+        
+        .country-card .card-body .theme-tag {
+            display: inline-block;
+            background: #f0f0f0;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            margin: 3px;
+            color: #333;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        .cambodia .card-header { background: #032ea1; }
+        .laos .card-header { background: #ce1126; }
+        .indonesia .card-header { background: #ce1126; }
+        .malaysia .card-header { background: #010066; }
+        .singapore .card-header { background: #ed2939; }
+        
+        .insights-section {
+            background: white;
+            border-radius: 10px;
+            padding: 40px;
+            margin-top: 40px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+        
+        .insights-section h2 {
+            color: #1a2a6c;
+            margin-bottom: 20px;
+            font-size: 1.8em;
+        }
+        
+        .insights-section h3 {
+            color: #b21f1f;
+            margin: 25px 0 10px;
+            font-size: 1.3em;
+        }
+        
+        .insights-section p {
+            margin-bottom: 15px;
+            color: #555;
+            text-align: justify;
+        }
+        
+        footer {
+            background: #1a1a2e;
+            color: white;
+            text-align: center;
+            padding: 30px;
+            margin-top: 60px;
+        }
+        
+        footer p {
+            opacity: 0.8;
+        }
+        
+        .analysis-link-banner {
+            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
+            color: white;
+            padding: 30px;
+            border-radius: 10px;
+            text-align: center;
+            margin: 40px 0;
+        }
+        
+        .analysis-link-banner h2 {
+            margin-bottom: 15px;
+        }
+        
+        .analysis-link-banner a {
+            color: #fdbb2d;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        
+        @media (max-width: 768px) {
+            header h1 { font-size: 2em; }
+            nav ul { flex-direction: column; align-items: center; }
+            .country-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>🌏 Voices of ASEAN</h1>
+        <p>A Literary Journey Through Cambodia, Laos, Indonesia, Malaysia, and Singapore</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="analysis.html">📖 Literary Analysis</a></li>
+            <li><a href="#cambodia">Cambodia</a></li>
+            <li><a href="#laos">Laos</a></li>
+            <li><a href="#indonesia">Indonesia</a></li>
+            <li><a href="#malaysia">Malaysia</a></li>
+            <li><a href="#singapore">Singapore</a></li>
+            <li><a href="#insights">Insights</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <h2>Welcome to Voices of ASEAN</h2>
+            <p>
+                This website is a celebration of the rich literary traditions of five Southeast Asian nations—
+                Cambodia, Laos, Indonesia, Malaysia, and Singapore. Through their stories, poems, and novels,
+                we explore the social, economic, political, and religious forces that have shaped these societies.
+                By understanding their literatures, we cultivate respect for diversity and appreciation for our
+                shared humanity as ASEAN neighbors.
+            </p>
+            <a href="analysis.html" class="cta-button">📖 Read the Full Literary Analysis</a>
+        </section>
+
+        <!-- LINK TO ANALYSIS -->
+        <div class="analysis-link-banner">
+            <h2>📝 Literary Analysis Paper</h2>
+            <p>Click the link below to read the complete comparative analysis of the five nations.</p>
+            <a href="analysis.html">➡️ Access the Literary Analysis Here ⬅️</a>
+        </div>
+
+        <!-- COUNTRY CARDS -->
+        <h2 style="text-align:center; color:#1a2a6c; margin-bottom:30px; font-size:2em;">Explore the Five Nations</h2>
+
+        <div class="country-grid">
+
+            <!-- CAMBODIA -->
+            <div class="country-card cambodia" id="cambodia">
+                <div class="card-header">
+                    <h3>🇰🇭 Cambodia</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Literary Themes:</strong> Trauma, survival, national healing, the legacy of the Khmer Rouge</p>
+                    <p><strong>Key Works:</strong> <em>The Road to the Khmer Rouge</em>, poetry of U Sam Oeur, the <em>Reamker</em> (Khmer Ramayana)</p>
+                    <p><strong>Cultural Elements:</strong> Theravada Buddhism, lotus symbolism, Mekong River imagery, oral storytelling</p>
+                    <p><strong>Social Issues:</strong> Post-genocide recovery, family reconstruction, poverty, justice</p>
+                    <div>
+                        <span class="theme-tag">Buddhism</span>
+                        <span class="theme-tag">Resilience</span>
+                        <span class="theme-tag">Healing</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- LAOS -->
+            <div class="country-card laos" id="laos">
+                <div class="card-header">
+                    <h3>🇱🇦 Laos</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Literary Themes:</strong> Justice, wit, cosmic order, anti-authoritarianism</p>
+                    <p><strong>Key Works:</strong> <em>Xieng Mieng</em> folk tales, <em>Phra Lak Phra Lam</em> (Lao Ramayana), <em>lam</em> sung poetry</p>
+                    <p><strong>Cultural Elements:</strong> Theravada Buddhism blended with animism, <em>naga</em> serpent symbolism, rice farming traditions</p>
+                    <p><strong>Social Issues:</strong> Rural poverty, colonial legacy, socialist revolution, ethnic diversity</p>
+                    <div>
+                        <span class="theme-tag">Folk Wisdom</span>
+                        <span class="theme-tag">Buddhism</span>
+                        <span class="theme-tag">Agrarian Life</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- INDONESIA -->
+            <div class="country-card indonesia" id="indonesia">
+                <div class="card-header">
+                    <h3>🇮🇩 Indonesia</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Literary Themes:</strong> Colonialism, education, social justice, identity, nationalism</p>
+                    <p><strong>Key Works:</strong> <em>Bumi Manusia</em> by Pramoedya Ananta Toer, <em>Laskar Pelangi</em> by Andrea Hirata, <em>Aku</em> by Chairil Anwar</p>
+                    <p><strong>Cultural Elements:</strong> <em>Wayang</em> shadow puppetry, <em>gamelan</em> music, Islamic cultural substratum, archipelago diversity</p>
+                    <p><strong>Social Issues:</strong> Post-colonial inequality, educational access, development challenges, ethnic plurality</p>
+                    <div>
+                        <span class="theme-tag">Nationalism</span>
+                        <span class="theme-tag">Education</span>
+                        <span class="theme-tag">Wayang</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MALAYSIA -->
+            <div class="country-card malaysia" id="malaysia">
+                <div class="card-header">
+                    <h3>🇲🇾 Malaysia</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Literary Themes:</strong> Multi-ethnic coexistence, urbanization, belonging, identity</p>
+                    <p><strong>Key Works:</strong> <em>Salina</em> by A. Samad Said, <em>The Return</em> by K.S. Maniam, <em>The Rice Mother</em> by Rani Manicka</p>
+                    <p><strong>Cultural Elements:</strong> <em>Keris</em> (dagger) symbolism, <em>songkok</em> and <em>baju kurung</em>, multilingual landscape (Malay, English, Chinese, Tamil)</p>
+                    <p><strong>Social Issues:</strong> Ethnic relations, economic disparities, political dominance, religious pluralism</p>
+                    <div>
+                        <span class="theme-tag">Pluralism</span>
+                        <span class="theme-tag">Urbanization</span>
+                        <span class="theme-tag">Identity</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- SINGAPORE -->
+            <div class="country-card singapore" id="singapore">
+                <div class="card-header">
+                    <h3>🇸🇬 Singapore</h3>
+                </div>
+                <div class="card-body">
+                    <p><strong>Literary Themes:</strong> Modernity, consumerism, individual vs. state, heritage erosion</p>
+                    <p><strong>Key Works:</strong> <em>Little Ironies</em> by Catherine Lim, <em>The Art of Charlie Chan Hock Chye</em> by Sonny Liew, <em>If We Dream Too Long</em> by Goh Poh Seng</p>
+                    <p><strong>Cultural Elements:</strong> HDB flat imagery, concrete-and-steel symbolism, religious diversity (Buddhism, Islam, Christianity, Hinduism)</p>
+                    <p><strong>Social Issues:</strong> Meritocracy pressures, traditional values erosion, dissent and conformity, rapid modernization</p>
+                    <div>
+                        <span class="theme-tag">Modernity</span>
+                        <span class="theme-tag">Meritocracy</span>
+                        <span class="theme-tag">Heritage</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- INSIGHTS SECTION -->
+        <section class="insights-section" id="insights">
+            <h2>💡 Insights Gained: Social, Economic, Political, and Religious Influences</h2>
+
+            <h3>Social Influences</h3>
+            <p>
+                The literatures of these five nations reveal how social structures—family, community, and class—shape individual lives.
+                Cambodian literature shows the breakdown and rebuilding of family after genocide. Laotian folk tales celebrate the
+                wisdom of common villagers. Indonesian novels expose the struggles of the marginalized to access education. Malaysian
+                literature navigates the complexities of a plural society. Singaporean stories reveal the quiet anxieties beneath
+                material prosperity. Across all five, literature serves as a mirror reflecting social realities and a lamp illuminating
+                paths toward empathy and understanding.
+            </p>
+
+            <h3>Economic Influences</h3>
+            <p>
+                Economic forces—colonial exploitation, agricultural livelihoods, rapid industrialization, and global trade—are woven
+                into the literary fabric of these nations. Cambodian narratives reflect post-war poverty and survival economics. Lao
+                literature is rooted in rice farming and rural life. Indonesian works address the gap between rich and poor. Malaysian
+                stories explore urban migration and economic mobility. Singaporean literature confronts the costs of affluence—the
+                erasure of kampong life and the pressures of consumerism.
+            </p>
+
+            <h3>Political Influences</h3>
+            <p>
+                Political history—colonialism, revolution, authoritarianism, and nation-building—shapes the themes and tones of these
+                literatures. Cambodian writing bears the scars of the Khmer Rouge. Lao literature reflects the legacy of socialist
+                revolution. Indonesian works engage with anti-colonial nationalism. Malaysian literature navigates the politics of
+                ethnicity and power. Singaporean stories explore the boundaries of dissent in a dominant-party state. Literature
+                becomes a site of political memory and a voice for the voiceless.
+            </p>
+
+            <h3>Religious Influences</h3>
+            <p>
+                Religion—Theravada Buddhism in Cambodia and Laos, Islam in Indonesia and Malaysia, and religious pluralism in
+                Singapore—provides moral frameworks, symbolic vocabularies, and spiritual solace. Buddhist concepts of karma, merit,
+                and impermanence shape Cambodian and Lao narratives. Islamic values and cultural practices inform Indonesian and
+                Malaysian literature. Singaporean literature reflects the coexistence of multiple faiths. Across all five nations,
+                religion and literature intertwine, offering readers pathways to meaning, ethics, and transcendence.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2026 Voices of ASEAN: A Literary Journey | Litr 102 – ASEAN Literature</p>
+        <p>Prepared by: [Your Name Here] | Section: [Your Section]</p>
+    </footer>
+
+</body>
+</html>
