@@ -3,229 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Voices of ASEAN: A Literary Journey</title>
+    <title>Voices of ASEAN: A Literary Journey | Group 6 - BSIE 3107</title>
     <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        
-        body {
-            font-family: 'Georgia', serif;
-            line-height: 1.6;
-            color: #333;
-            background-color: #f9f6f0;
-        }
-        
-        header {
-            background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
-            color: white;
-            padding: 40px 20px;
-            text-align: center;
-        }
-        
-        header h1 {
-            font-size: 2.8em;
-            margin-bottom: 10px;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
-        }
-        
-        header p {
-            font-size: 1.2em;
-            font-style: italic;
-            opacity: 0.9;
-        }
-        
-        nav {
-            background-color: #1a1a2e;
-            padding: 15px;
-            position: sticky;
-            top: 0;
-            z-index: 100;
-        }
-        
-        nav ul {
-            list-style: none;
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 10px;
-        }
-        
-        nav ul li a {
-            color: white;
-            text-decoration: none;
-            padding: 10px 20px;
-            border-radius: 5px;
-            transition: background 0.3s;
-            font-family: 'Arial', sans-serif;
-            font-weight: bold;
-        }
-        
-        nav ul li a:hover {
-            background-color: #fdbb2d;
-            color: #1a1a2e;
-        }
-        
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 40px 20px;
-        }
-        
-        .hero {
-            text-align: center;
-            padding: 60px 20px;
-            background: white;
-            border-radius: 10px;
-            margin-bottom: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-        
-        .hero h2 {
-            font-size: 2em;
-            color: #1a2a6c;
-            margin-bottom: 20px;
-        }
-        
-        .hero p {
-            font-size: 1.1em;
-            max-width: 800px;
-            margin: 0 auto 30px;
-            color: #555;
-        }
-        
-        .cta-button {
-            display: inline-block;
-            background: linear-gradient(135deg, #b21f1f, #fdbb2d);
-            color: white;
-            padding: 15px 40px;
-            text-decoration: none;
-            border-radius: 50px;
-            font-size: 1.1em;
-            font-weight: bold;
-            transition: transform 0.3s, box-shadow 0.3s;
-            font-family: 'Arial', sans-serif;
-        }
-        
-        .cta-button:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(178, 31, 31, 0.4);
-        }
-        
-        .country-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-            gap: 30px;
-            margin-top: 40px;
-        }
-        
-        .country-card {
-            background: white;
-            border-radius: 10px;
-            overflow: hidden;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-            transition: transform 0.3s;
-        }
-        
-        .country-card:hover {
-            transform: translateY(-5px);
-        }
-        
-        .country-card .card-header {
-            padding: 20px;
-            color: white;
-            text-align: center;
-        }
-        
-        .country-card .card-header h3 {
-            font-size: 1.5em;
-        }
-        
-        .country-card .card-body {
-            padding: 20px;
-        }
-        
-        .country-card .card-body p {
-            color: #555;
-            margin-bottom: 15px;
-        }
-        
-        .country-card .card-body .theme-tag {
-            display: inline-block;
-            background: #f0f0f0;
-            padding: 5px 12px;
-            border-radius: 15px;
-            font-size: 0.85em;
-            margin: 3px;
-            color: #333;
-            font-family: 'Arial', sans-serif;
-        }
-        
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; line-height: 1.6; color: #333; background-color: #f9f6f0; }
+        header { background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d); color: white; padding: 40px 20px; text-align: center; }
+        header h1 { font-size: 2.8em; margin-bottom: 10px; text-shadow: 2px 2px 4px rgba(0,0,0,0.3); }
+        header p { font-size: 1.2em; font-style: italic; opacity: 0.9; }
+        nav { background-color: #1a1a2e; padding: 15px; position: sticky; top: 0; z-index: 100; }
+        nav ul { list-style: none; display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; }
+        nav ul li a { color: white; text-decoration: none; padding: 10px 20px; border-radius: 5px; transition: background 0.3s; font-family: 'Arial', sans-serif; font-weight: bold; }
+        nav ul li a:hover { background-color: #fdbb2d; color: #1a1a2e; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 40px 20px; }
+        .hero { text-align: center; padding: 60px 20px; background: white; border-radius: 10px; margin-bottom: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .hero h2 { font-size: 2em; color: #1a2a6c; margin-bottom: 20px; }
+        .hero p { font-size: 1.1em; max-width: 800px; margin: 0 auto 30px; color: #555; }
+        .cta-button { display: inline-block; background: linear-gradient(135deg, #b21f1f, #fdbb2d); color: white; padding: 15px 40px; text-decoration: none; border-radius: 50px; font-size: 1.1em; font-weight: bold; transition: transform 0.3s, box-shadow 0.3s; font-family: 'Arial', sans-serif; }
+        .cta-button:hover { transform: translateY(-3px); box-shadow: 0 6px 20px rgba(178, 31, 31, 0.4); }
+        .country-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .country-card { background: white; border-radius: 10px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.1); transition: transform 0.3s; }
+        .country-card:hover { transform: translateY(-5px); }
+        .country-card .card-header { padding: 20px; color: white; text-align: center; }
+        .country-card .card-header h3 { font-size: 1.5em; }
+        .country-card .card-body { padding: 20px; }
+        .country-card .card-body p { color: #555; margin-bottom: 15px; }
+        .country-card .card-body .theme-tag { display: inline-block; background: #f0f0f0; padding: 5px 12px; border-radius: 15px; font-size: 0.85em; margin: 3px; color: #333; font-family: 'Arial', sans-serif; }
         .cambodia .card-header { background: #032ea1; }
         .laos .card-header { background: #ce1126; }
         .indonesia .card-header { background: #ce1126; }
         .malaysia .card-header { background: #010066; }
         .singapore .card-header { background: #ed2939; }
-        
-        .insights-section {
-            background: white;
-            border-radius: 10px;
-            padding: 40px;
-            margin-top: 40px;
-            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
-        }
-        
-        .insights-section h2 {
-            color: #1a2a6c;
-            margin-bottom: 20px;
-            font-size: 1.8em;
-        }
-        
-        .insights-section h3 {
-            color: #b21f1f;
-            margin: 25px 0 10px;
-            font-size: 1.3em;
-        }
-        
-        .insights-section p {
-            margin-bottom: 15px;
-            color: #555;
-            text-align: justify;
-        }
-        
-        footer {
-            background: #1a1a2e;
-            color: white;
-            text-align: center;
-            padding: 30px;
-            margin-top: 60px;
-        }
-        
-        footer p {
-            opacity: 0.8;
-        }
-        
-        .analysis-link-banner {
-            background: linear-gradient(135deg, #1a2a6c, #b21f1f);
-            color: white;
-            padding: 30px;
-            border-radius: 10px;
-            text-align: center;
-            margin: 40px 0;
-        }
-        
-        .analysis-link-banner h2 {
-            margin-bottom: 15px;
-        }
-        
-        .analysis-link-banner a {
-            color: #fdbb2d;
-            font-weight: bold;
-            font-size: 1.2em;
-        }
-        
+        .insights-section { background: white; border-radius: 10px; padding: 40px; margin-top: 40px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); }
+        .insights-section h2 { color: #1a2a6c; margin-bottom: 20px; font-size: 1.8em; }
+        .insights-section h3 { color: #b21f1f; margin: 25px 0 10px; font-size: 1.3em; }
+        .insights-section p { margin-bottom: 15px; color: #555; text-align: justify; }
+        footer { background: #1a1a2e; color: white; text-align: center; padding: 30px; margin-top: 60px; }
+        footer p { opacity: 0.8; }
+        .analysis-link-banner { background: linear-gradient(135deg, #1a2a6c, #b21f1f); color: white; padding: 30px; border-radius: 10px; text-align: center; margin: 40px 0; }
+        .analysis-link-banner h2 { margin-bottom: 15px; }
+        .analysis-link-banner a { color: #fdbb2d; font-weight: bold; font-size: 1.2em; }
         @media (max-width: 768px) {
             header h1 { font-size: 2em; }
             nav ul { flex-direction: column; align-items: center; }
@@ -255,7 +71,6 @@
 
     <div class="container">
 
-        <!-- HERO SECTION -->
         <section class="hero" id="home">
             <h2>Welcome to Voices of ASEAN</h2>
             <p>
@@ -268,23 +83,18 @@
             <a href="analysis.html" class="cta-button">📖 Read the Full Literary Analysis</a>
         </section>
 
-        <!-- LINK TO ANALYSIS -->
         <div class="analysis-link-banner">
             <h2>📝 Literary Analysis Paper</h2>
             <p>Click the link below to read the complete comparative analysis of the five nations.</p>
             <a href="analysis.html">➡️ Access the Literary Analysis Here ⬅️</a>
         </div>
 
-        <!-- COUNTRY CARDS -->
         <h2 style="text-align:center; color:#1a2a6c; margin-bottom:30px; font-size:2em;">Explore the Five Nations</h2>
 
         <div class="country-grid">
 
-            <!-- CAMBODIA -->
             <div class="country-card cambodia" id="cambodia">
-                <div class="card-header">
-                    <h3>🇰🇭 Cambodia</h3>
-                </div>
+                <div class="card-header"><h3>🇰🇭 Cambodia</h3></div>
                 <div class="card-body">
                     <p><strong>Literary Themes:</strong> Trauma, survival, national healing, the legacy of the Khmer Rouge</p>
                     <p><strong>Key Works:</strong> <em>The Road to the Khmer Rouge</em>, poetry of U Sam Oeur, the <em>Reamker</em> (Khmer Ramayana)</p>
@@ -298,11 +108,8 @@
                 </div>
             </div>
 
-            <!-- LAOS -->
             <div class="country-card laos" id="laos">
-                <div class="card-header">
-                    <h3>🇱🇦 Laos</h3>
-                </div>
+                <div class="card-header"><h3>🇱🇦 Laos</h3></div>
                 <div class="card-body">
                     <p><strong>Literary Themes:</strong> Justice, wit, cosmic order, anti-authoritarianism</p>
                     <p><strong>Key Works:</strong> <em>Xieng Mieng</em> folk tales, <em>Phra Lak Phra Lam</em> (Lao Ramayana), <em>lam</em> sung poetry</p>
@@ -316,11 +123,8 @@
                 </div>
             </div>
 
-            <!-- INDONESIA -->
             <div class="country-card indonesia" id="indonesia">
-                <div class="card-header">
-                    <h3>🇮🇩 Indonesia</h3>
-                </div>
+                <div class="card-header"><h3>🇮🇩 Indonesia</h3></div>
                 <div class="card-body">
                     <p><strong>Literary Themes:</strong> Colonialism, education, social justice, identity, nationalism</p>
                     <p><strong>Key Works:</strong> <em>Bumi Manusia</em> by Pramoedya Ananta Toer, <em>Laskar Pelangi</em> by Andrea Hirata, <em>Aku</em> by Chairil Anwar</p>
@@ -334,11 +138,8 @@
                 </div>
             </div>
 
-            <!-- MALAYSIA -->
             <div class="country-card malaysia" id="malaysia">
-                <div class="card-header">
-                    <h3>🇲🇾 Malaysia</h3>
-                </div>
+                <div class="card-header"><h3>🇲🇾 Malaysia</h3></div>
                 <div class="card-body">
                     <p><strong>Literary Themes:</strong> Multi-ethnic coexistence, urbanization, belonging, identity</p>
                     <p><strong>Key Works:</strong> <em>Salina</em> by A. Samad Said, <em>The Return</em> by K.S. Maniam, <em>The Rice Mother</em> by Rani Manicka</p>
@@ -352,11 +153,8 @@
                 </div>
             </div>
 
-            <!-- SINGAPORE -->
             <div class="country-card singapore" id="singapore">
-                <div class="card-header">
-                    <h3>🇸🇬 Singapore</h3>
-                </div>
+                <div class="card-header"><h3>🇸🇬 Singapore</h3></div>
                 <div class="card-body">
                     <p><strong>Literary Themes:</strong> Modernity, consumerism, individual vs. state, heritage erosion</p>
                     <p><strong>Key Works:</strong> <em>Little Ironies</em> by Catherine Lim, <em>The Art of Charlie Chan Hock Chye</em> by Sonny Liew, <em>If We Dream Too Long</em> by Goh Poh Seng</p>
@@ -372,7 +170,6 @@
 
         </div>
 
-        <!-- INSIGHTS SECTION -->
         <section class="insights-section" id="insights">
             <h2>💡 Insights Gained: Social, Economic, Political, and Religious Influences</h2>
 
@@ -418,7 +215,7 @@
 
     <footer>
         <p>© 2026 Voices of ASEAN: A Literary Journey | Litr 102 – ASEAN Literature</p>
-        <p>Prepared by: [Your Name Here] | Section: [Your Section]</p>
+        <p><strong>Prepared by: Group 6 | Section: BSIE - 3107</strong></p>
     </footer>
 
 </body>
